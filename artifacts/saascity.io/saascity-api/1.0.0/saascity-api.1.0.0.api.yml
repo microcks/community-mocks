@@ -1,0 +1,34 @@
+apiVersion: mocks.microcks.io/v1alpha1
+kind: APIVersion
+metadata:
+  name: saascity-api.1.0.0
+  displayName: SaaSCity Public & Maker API
+  createdAt: '2026-11-27T00:00:00.000Z'
+  description: OpenAPI 3.1 mock contract covering SaaSCity keyless public discovery
+    endpoints (/ask, /api/mcp) and Maker API v1 routes (/api/maker/v1/me, /search,
+    /listings, /drafts).
+  icon:
+  - base64data: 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
+    mediatype: image/png
+spec:
+  version: 1.0.0
+  capabilities: Full Mocks
+  contracts:
+  - type: openapi
+    url: https://raw.githubusercontent.com/best-directories/saascity-api-mocks/main/saascity-openapi-3.1.yaml
+  links:
+  - name: Website
+    url: https://saascity.io
+  - name: MCP Documentation
+    url: https://saascity.io/mcp
+  - name: OpenAPI Spec Repository
+    url: https://github.com/best-directories/saascity-api-mocks
+  maintainers:
+  - name: SaaSCity
+    email: support@saascity.io
+  keywords:
+  - saas
+  - directory
+  - nlweb
+  - mcp
+  - openapi
